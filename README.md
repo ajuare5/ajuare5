@@ -1,6 +1,6 @@
 # Arturo Juarez Jr.
 
-MS Business Analytics candidate at **UT Austin McCombs School of Business** (May 2026), with a background in data science, machine learning, and optimization. Currently interning at **Cisco Systems**, building autoscaling infrastructure for firewall systems using Kubernetes and Python.
+MS Business Analytics candidate at **UT Austin McCombs School of Business** (May 2026), with a background in data science, machine learning, and optimization. Currently interning at **Cisco Systems**, building autoscaling infrastructure for firewall systems using Kubernetes and Python. 
 
 ---
 
